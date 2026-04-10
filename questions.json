@@ -1,0 +1,148 @@
+{
+  "heading": "G3_Multiplication Using Arrays-II",
+  "topics": [
+    {
+      "heading": "Multiplication Using Arrays-II",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": [
+      "The fairy dust has arranged glowing stones in an array. Which multiplication statement matches it?"
+    ],
+    "options": ["6 x 1 = 6", "3 x 3 = 9", "2 x 3 = 6", "3 x 2 = 6"],
+    "answer": 3,
+      "image": "./assests/images/question/23.png"
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "The enchanted shapes twinkle in a pattern. Which multiplication statement matches the array?"
+    ],
+    "options": ["3 x 4 = 12", "3 x 5 = 15", "4 x 3 = 12", "5 x 3 = 15"],
+    "answer": 2,
+      "image": "./assests/images/question/24.png"
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "The magical rainbows are forming a grid in the sky! What multiplication statement represents this array?"
+    ],
+    "options": ["5 x 3 = 15", "6 x 3 = 18", "3 x 5 = 15", "3 x 6 = 18"],
+    "answer": 0,
+      "image": "./assests/images/question/25.png"
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "The circles are glowing in neat rows. Select the correct multiplication statement."
+    ],
+    "options": ["4 x 3 = 12", "5 x 2 = 10", "6 x 2 = 12", "2 x 5 = 10"],
+    "answer": 3,
+      "image": "./assests/images/question/26.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Mia sees enchanted stars growing in perfect rows. Which multiplication sentence matches the array?"
+    ],
+    "options": ["6 x 3 = 18", "4 x 6 = 24", "3 x 8 = 24", "6 x 4 = 24"],
+    "answer": 1,
+      "image": "./assests/images/question/27.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Sparkling gems are arranged in a treasure chest. Which multiplication statement describes the array?"
+    ],
+    "options": ["5 x 3 = 15", "6 x 3 = 18", "3 x 5 = 15", "3 x 6 = 18"],
+    "answer": 3,
+      "image": "./assests/images/question/28.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The golden bells in the fairy village chime in an array. What is the correct multiplication statement?"
+    ],
+    "options": ["2 x 6 = 12", "6 x 2 = 12", "2 x 7 = 14", "7 x 2 = 14"],
+    "answer": 2,
+      "image": "./assests/images/question/29.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "The enchanted garden is filled with magical pearls in a pattern. What is the correct multiplication statement?"
+    ],
+    "options": ["4 x 7 = 28", "4 x 6 = 24", "6 x 4 = 24", "7 x 4 = 28"],
+    "answer": 3,
+      "image": "./assests/images/question/30.png"
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Luna's twinkling bows form a glowing array in the night sky. Select the matching multiplication statement."
+    ],
+    "options": ["6 x 5 = 30", "5 x 7 = 35", "5 x 6 = 30", "6 x 6 = 36"],
+    "answer": 0,
+      "image": "./assests/images/question/31.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "The shimmering flower floats in the air. What multiplication statement matches the array?"
+    ],
+    "options": ["7 x 3 = 21", "8 x 3 = 24", "3 x 7 = 21", "3 x 8 = 24"],
+    "answer": 2,
+      "image": "./assests/images/question/32.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The <b>golden coins</b> in the treasure chest are arranged in rows. Which multiplication matches the coins?"
+    ],
+    "options": ["7 x 3 = 21", "6 x 3 = 18", "3 x 7 = 21", "3 x 6 = 18"],
+    "answer": 0,
+      "image": "./assests/images/question/33.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "The <b>colorful kites</b> are flying high in the sky in neat columns. What multiplication sentence matches them?"
+    ],
+    "options": ["8 x 3 = 24", "3 x 9 = 27", "3 x 7 = 21", "9 x 3 = 27"],
+    "answer": 1,
+      "image": "./assests/images/question/34.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The mystical lanterns in the enchanted cave glow in an array. What is the correct multiplication?"
+    ],
+    "options": ["10 x 4 = 40", "11 x 4 = 44", "4 x 11 = 44", "4 x 10 = 40"],
+    "answer": 3,
+      "image": "./assests/images/question/35.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The shimmering seashells are lined up. Which multiplication is correct?"
+    ],
+    "options": ["8 x 2 = 16", "2 x 8 = 16", "9 x 2 = 18", "2 x 9 = 18"],
+    "answer": 1,
+      "image": "./assests/images/question/36.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "The magic potions in the wizard’s shop are stacked in an array. What multiplication matches the pattern?"
+    ],
+    "options": ["6 x 5 = 30", "5 x 7 = 35", "5 x 6 = 30", "7 x 5 = 35"],
+    "answer": 3,
+      "image": "./assests/images/question/37.png"
+  }
+
+]
+
+    }
+  ]
+}
